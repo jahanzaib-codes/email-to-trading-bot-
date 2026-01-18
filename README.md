@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 📧 Email-to-Raymond James Auto-Trader
 
 [![Python](https://img.shields.io/badge/Python-3.9+-blue.svg)](https://python.org)
@@ -157,7 +158,7 @@ Body: DayTraderRockStar: SOLD 1 SPY Jan0526 684 CALL @ 3.83 +$304.02 Profit 09:3
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-repo/rj-auto-trader.git
+git clone https://github.com/jahanzaib-codes/email-to-trading-bot-.git
 cd rj-auto-trader
 
 # Create virtual environment
@@ -415,8 +416,12 @@ This software is proprietary. Unauthorized distribution or use is prohibited.
 
 ## 📞 Support
 
-For technical support, contact: [support@yourdomain.com](mailto:support@yourdomain.com)
+For technical support, contact: [Jahanzaibchanna70@gmail.com](mailto:support@yourdomain.com)
 
 ---
 
 *Last Updated: January 2026*
+=======
+# email-to-trading-bot-
+A production-grade automated trading system that executes Raymond James market orders from real-time email trade signals with automated SMS OTP handling and robust risk management.
+>>>>>>> eb156d5392fc3947a7ebc03d6314d6ae137c5ef9
